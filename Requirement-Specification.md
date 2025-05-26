@@ -1,8 +1,4 @@
-# Requirements Specification
 
-This document outlines the different types of requirements for the application.
-
----
 
 ## 1. Functional Requirements
 
