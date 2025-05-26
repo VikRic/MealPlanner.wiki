@@ -7,5 +7,5 @@
 
 
 ## 🗂️ Tests
-- [TestSpecification](TestSpecification)
+- [Test Specification](Test-Specification)
 
