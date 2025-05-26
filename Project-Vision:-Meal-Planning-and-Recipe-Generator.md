@@ -1,5 +1,3 @@
-# Project Vision: Meal Planning and Recipe Generator
-
 #### Study Format: [School program - first year](https://lnu.se/program/webbprogrammerare/kalmar-ht/)
 
 #### Project Name: Meal Planner
