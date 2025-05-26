@@ -1,4 +1,4 @@
 ## 🗂️ Documents
-- [Architecture](Documents/Architecture)
-- [Project Plan](Documents/Project-Plan)
-- [Project Vision](Documents/Project-Vision)
+- [Architecture](Architecture)
+- [Project Plan](Project-Plan)
+- [Project Vision](Project-Vision)
