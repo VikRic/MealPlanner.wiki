@@ -1,5 +1,3 @@
-# Risk List
-
 The purpose of the risk list is to ensure a successful project by identifying and highlighting risks, as well as developing a plan for how these should be managed. Risks are therefore an important input to iteration planning.
 
 ---
