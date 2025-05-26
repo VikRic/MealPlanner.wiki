@@ -65,7 +65,7 @@ MealPlanner/
 
 In the terminal type the following and both the frontend and backend server will start:
 
-git clone git@github.com:VikRic/MealPlanner.git
+git clone [git@github.com:VikRic/MealPlanner.git](git@github.com:VikRic/MealPlanner.git)
 
 cd MealPlanner
 
