@@ -229,7 +229,7 @@ Scenario: Get a specific recipe
 
 ---
 
-### TC2.4 Pick an allergy in the allergy dropdown
+### TC2.4 Pick a restriction in the restriction dropdown
 
 Use case: 05:
 
@@ -249,7 +249,7 @@ Scenario: Get a specific recipe
 
 ---
 
-### TC2.5 Write a cuisine in the cuisine inputfield
+### TC2.5 Choose a cuisine in the cuisine combobox
 
 Use case: 06:
 
