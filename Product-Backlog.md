@@ -4,7 +4,7 @@
 
 **Mål**: Users should be able to register
 
-**TestCase**: [TC1.1](Test-Specification#tc11-register-new-user)
+**TestCase**: [TC 1.1](../test-specification#tc11-register-new-user)
 
 **Stakeholders**:
 
@@ -17,19 +17,20 @@
 
 **Title**: User Login\
 **Goal**: Users should be able to log in\
-**Test Case**: TC1.2\
+**Test Case**: [TC 1.2](../Test-Specification#tc12-login-user)
+
 **Stakeholders**:
 
 1. **End User**: Needs to be able to log in.
 2. **Administrator**: To verify that the login process works.
-
 ---
 
 ### **Use Case 03:** GET Request
 
 **Title**: Perform a GET Request\
 **Goal**: Users should be able to retrieve recipes\
-**Test Case**: TC2.1\
+**Test Case**: [TC 2.1](../Test-Specification#tc21-get-data-from-api-on-frontend-successful)
+
 **Stakeholders**:
 
 1. **End User**: Needs to be able to retrieve recipes.
@@ -41,7 +42,8 @@
 
 **Title**: Allergy Filtering\
 **Goal**: Users should be able to filter recipes based on selected allergy options\
-**Test Case**: TC2.4\
+**Test Case**: [TC 2.4](../Test-Specification#tc24-pick-a-restriction-in-the-restriction-dropdown)
+
 **Stakeholders**:
 
 1. **End User**: Should receive specific recipes.
@@ -53,7 +55,8 @@
 
 **Title**: Cuisine Filtering\
 **Goal**: Users should be able to filter recipes based on selected cuisine\
-**Test Case**: TC2.5\
+**Test Case**: [TC 2.5](../Test-Specification#tc25-choose-a-cuisine-in-the-cuisine-combobox)
+
 **Stakeholders**:
 
 1. **End User**: Should receive specific recipes.
@@ -65,7 +68,8 @@
 
 **Title**: Time Filtering\
 **Goal**: Users should be able to filter recipes based on preparation time\
-**Test Case**: TC2.3\
+**Test Case**: [TC 2.3](../Test-Specification#tc23-pick-a-time-limit-in-the-eta-dropdown)
+
 **Stakeholders**:
 
 1. **End User**: Should receive specific recipes.
@@ -77,7 +81,8 @@
 
 **Title**: Calendar View\
 **Goal**: Users should be able to see their weekly meal plan\
-**Test Case**: TC3.1\
+**Test Case**: [TC 3.1](../Test-Specification#tc31-show-a-calendar)
+
 **Stakeholders**:
 
 1. **End User**: Needs to be able to see selected recipes for the week.
@@ -88,7 +93,8 @@
 
 **Title**: Add Recipe\
 **Goal**: Users should be able to add recipes to the calendar view\
-**Test Case**: TC3.2\
+**Test Case**: [TC 3.2](../Test-Specification#tc32-add-recipe-to-calendar)
+
 **Stakeholders**:
 
 1. **End User**: Needs to be able to add recipes.
