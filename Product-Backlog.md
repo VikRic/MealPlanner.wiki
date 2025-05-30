@@ -4,7 +4,7 @@
 
 **Mål**: Users should be able to register
 
-**TestCase**: [TC1.1](Testning/Testspecifikation#tc11-register-new-user)
+**TestCase**: [TC1.1](Test-Specification#tc11-register-new-user)
 
 **Stakeholders**:
 
