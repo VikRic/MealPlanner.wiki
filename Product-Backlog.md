@@ -101,6 +101,18 @@
 2. **Administrator**: To ensure data is correctly stored in MongoDB.
 
 ---
+### **Use Case 09:** Ingredient search
+
+**Title**: Search recipe by ingredient\
+**Goal**: Users should be able to search recipes by ingredients\
+**Test Case**: [TC 2.6](../Test-Specification#tc26-search-recipe-by-ingredient)
+
+**Stakeholders**:
+
+1. **End User**: Needs to be able to search recipes by ingredients.
+
+
+---
 
 ### **General Requirements for Requirements**
 
@@ -116,18 +128,18 @@
 
 | ID | Name | Type | Status | Clear Description | Testable | Priority | Dependencies |
 |----|------|------|--------|-------------------|----------|----------|--------------|
-| 001 | Input Fields | Functional | :white_check_mark: Implemented | Ability to enter data in fields to modify the data sent to the server. | Enter data in fields and verify it is sent. | High | None |
-| 002 | Accept Posts | Functional | :white_check_mark: Implemented | Client should be able to send POST requests using the input fields. | Enter data, click send, verify data is stored on the server. | High | Requirement 001 |
-| 003 | API Call | Functional | :white_check_mark: Implemented | API call should reflect user inputs. | Enter data, click send, verify correct POST request. | High | Requirements 001, 002 |
-| 004 | User Registration | Quality | :white_check_mark: Implemented | Enable user account creation. | Click login, select register, fill fields, click OK, see confirmation. | Medium | \- |
-| 005 | User Login | Quality | :white_check_mark: Implemented | Enable users to log in and log out. | Click login, fill fields, click OK, see confirmation. | Medium | \- |
-| 006 | Recipe Display | Functional | :white_check_mark: Implemented | Show image and recipe after user input. | Input data, check data returned from Spoonacular is displayed. | High | Requirement 003 |
-| 007 | Save Meal Plan | Functional | :white_check_mark: Implemented | Allow users to save and reuse meal plans. | Save and reload a meal plan. | Medium | Requirement 006 |
-| 008 | Allergy Filtering | Functional | :white_check_mark: Implemented | Recipes should exclude ingredients based on allergy inputs. | Enter allergies, generate plan, verify no allergens present. | High | Requirement 003 |
-| 009 | Weekly Plan | Functional | :white_check_mark: Implemented | Enable creation of a weekly meal schedule. | Create and view a weekly meal plan. | High | \- |
-| 010 | Shopping List | Functional | :white_check_mark: Implemented | Generate a shopping list based on the weekly meal plan. | Input data, server sends post to Spoonacular, list is shown. | High | Requirement 009 |
-| 012 | Save Recipes to MongoDB | Functional | :white_check_mark: Implemented | Call Spoonacular API and save data to MongoDB. | Ensure data shown comes from MongoDB, not the API. | High | Requirement 003 |
-| 013 | Recipe Filtering | Functional | :white_check_mark: Implemented | Search recipes by cuisine or allergies (e.g., gluten-free, vegan). | Results should match user input requirements. | High | Requirement 001 |
-| 014 | Update recipeCard | Design | :white_check_mark: Implemented | Make each recipe card more user friendly |  | Medium |  |
-| 015 | API fetch on timer | Functional | :white_check_mark: Implemented | Fetch new recipes on timer instead of when users want a new recipe. | Check mongoDB if new recipes come in. | Medium |  |
-
+| 001 | Input Fields | Functional | :white_check_mark: Tested| Ability to enter data in fields to modify the data sent to the server. | Enter data in fields and verify it is sent. | High | None |
+| 002 | Accept Posts | Functional | :white_check_mark: Tested| Client should be able to send POST requests using the input fields. | Enter data, click send, verify data is stored on the server. | High | Requirement 001 |
+| 003 | API Call | Functional | :white_check_mark: Tested| API call should reflect user inputs. | Enter data, click send, verify correct POST request. | High | Requirements 001, 002 |
+| 004 | User Registration | Quality | :white_check_mark: Tested| Enable user account creation. | Click login, select register, fill fields, click OK, see confirmation. | Medium | \- |
+| 005 | User Login | Quality | :white_check_mark: Tested| Enable users to log in and log out. | Click login, fill fields, click OK, see confirmation. | Medium | \- |
+| 006 | Recipe Display | Functional | :white_check_mark: Tested| Show image and recipe after user input. | Input data, check data returned from Spoonacular is displayed. | High | Requirement 003 |
+| 007 | Save Meal Plan | Functional | :white_check_mark: Tested| Allow users to save and reuse meal plans. | Save and reload a meal plan. | Medium | Requirement 006 |
+| 008 | Allergy Filtering | Functional | :white_check_mark: Tested| Recipes should exclude ingredients based on allergy inputs. | Enter allergies, generate plan, verify no allergens present. | High | Requirement 003 |
+| 009 | Weekly Plan | Functional | :white_check_mark: Tested| Enable creation of a weekly meal schedule. | Create and view a weekly meal plan. | High | \- |
+| 010 | Shopping List | Functional | :white_check_mark: Tested| Generate a shopping list based on the weekly meal plan. | Input data, server sends post to Spoonacular, list is shown. | High | Requirement 009 |
+| 012 | Save Recipes to MongoDB | Functional | :white_check_mark: Tested| Call Spoonacular API and save data to MongoDB. | Ensure data shown comes from MongoDB, not the API. | High | Requirement 003 |
+| 013 | Recipe Filtering | Functional | :white_check_mark: Tested| Search recipes by cuisine or allergies (e.g., gluten-free, vegan). | Results should match user input requirements. | High | Requirement 001 |
+| 014 | Update recipeCard | Design | :white_check_mark: Tested| Make each recipe card more user friendly |  | Medium |  |
+| 015 | API fetch on timer | Functional | :white_check_mark: Tested| Fetch new recipes on timer instead of when users want a new recipe. | Check mongoDB if new recipes come in. | Medium |  |
+| 016 | Ingredient Search | Functional | Implemented | Search recipe based on ingredients. | See if recipes contain set ingredients | Medium |  
