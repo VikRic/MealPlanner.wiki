@@ -269,6 +269,25 @@ Scenario: Get a specific recipe
 
 ---
 
+### TC2.6 Search recipe by ingredient
+
+Use case: 09:
+
+Scenario: Search recipe via ingredients
+
+#### Test steps
+
+* Start the app
+* On the navbar - click Recipe
+* Fill in data according to previous tests. This time in the "Search for ingredient in recipe" field. Enter "bean"
+
+
+### Expected
+
+* All recipes that show up should have bean as an ingredient.
+
+---
+
 ### TC3.1 Show a calendar
 
 Use case: 07:
@@ -325,21 +344,3 @@ Scenario: Show ingredientlist
 
 ---
 
-### TC2.6 Search recipe by ingredient
-
-Use case: 09:
-
-Scenario: Search recipe via ingredients
-
-#### Test steps
-
-* Start the app
-* On the navbar - click Recipe
-* Fill in data according to previous tests. This time in the "Search for ingredient in recipe" field. Enter "bean"
-
-
-### Expected
-
-* All recipes that show up should have bean as an ingredient.
-
----
