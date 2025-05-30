@@ -289,7 +289,7 @@ Scenario: Show a calendar
 
 ### TC3.2 Add recipe to calendar
 
-Use case: 07:
+Use case: 08:
 
 Scenario: Add recipe to calendar
 
@@ -304,5 +304,42 @@ Scenario: Add recipe to calendar
 ### Expected
 
 * The app should show a alert in the top of the screen with the text Recipe added.
+
+---
+
+### TC4.1 Show ingredientlist
+
+Use case: 08:
+
+Scenario: Show ingredientlist
+
+#### Test steps
+
+* Start the app
+* On the navbar - click Recipe
+* On the right side of the screen you have weekly ingredients. That should update when you add or remove a recipe.
+
+### Expected
+
+* The ingredient list should show an updated list of all ingredients.
+
+---
+
+### TC2.6 Search recipe by ingredient
+
+Use case: 09:
+
+Scenario: Search recipe via ingredients
+
+#### Test steps
+
+* Start the app
+* On the navbar - click Recipe
+* Fill in data according to previous tests. This time in the "Search for ingredient in recipe" field. Enter "bean"
+
+
+### Expected
+
+* All recipes that show up should have bean as an ingredient.
 
 ---
